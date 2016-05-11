@@ -1,5 +1,4 @@
-# Constraints in Peloton
-------
+
 We support different kinds of constraints in Peloton now:
 
 ###In <code>CREATE TABLE</code> statements:
